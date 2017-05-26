@@ -1,4 +1,4 @@
-##First step:
+## First step:
 Create a new ImmersiveColors object
 ```pas
 var
@@ -8,14 +8,14 @@ begin
 end;
 ```
 
-##Checking if immersive colors are supported by your OS:
+## Checking if immersive colors are supported by your OS:
 use ```TImmersiveColors.IsImmersiveColorsSupported``` property to check if immersive colors are supported.
 ```pas
 if m.IsImmersiveColorsSupported then
 // Supported.
 ```
 
-##Getting Active color set:
+## Getting Active color set:
 ```pas
 var
   ActiveSet: TColorSet;
@@ -24,14 +24,14 @@ begin
 end;
 ```
 
-##Accessing Immersive colors:
+## Accessing Immersive colors:
 You can get Immersive color value using ```TColorSet.Colors``` property.
 ```pas
   Color := ActiveSet.Colors[ImmersiveSaturatedBackground];
 ```
 For a complete list of available immersive colors, refer to ```TImmersiveColorType``` type.
 
-##Get notified when user changes Immersive colors settings:
+## Get notified when user changes Immersive colors settings:
 ```pas
 procedure TMain.ColorSetChanged(Sender: TObject);
 begin
